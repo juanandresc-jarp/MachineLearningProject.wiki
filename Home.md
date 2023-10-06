@@ -1,5 +1,5 @@
 <div align="center">
-    <h1>FitSteps</h1>
+    <h1>GRUPO 1</h1>
     <p>Hola y bienvenido a la Wiki oficial de FitSteps! Aquí encontrarás toda la información que necesitas para sacar el máximo provecho de nuestra innovadora aplicación de fitness.</p>
 </div>
 
